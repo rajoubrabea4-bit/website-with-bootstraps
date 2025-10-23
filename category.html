@@ -1,0 +1,1074 @@
+<!DOCTYPE html>
+<html lang="en" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STORE | CATEGORIES</title>
+    <link rel="icon" href="images/logo/logo.jpg">
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/bootstraps.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+</head>
+
+<body>
+    <header>
+        <div class="top-header d-flex py-2 ">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-6 col-md-4">
+                        <a href="">
+                            <img src="images/logo/logo1.jpg" width="150px" alt="">
+                        </a>
+                    </div>
+                    <div class="col-6 col-md-4">
+                        <input type="text" placeholder="البحث" class="form-control">
+                    </div>
+                    <div class="col-md-4 left-header align-items-center d-none d-lg-flex justify-content-center">
+                        <a data-bs-toggle="offcanvas" href="#cart" role="button" aria-controls="offcanvasExample">سلة
+                            <i class="fa-solid fa-cart-shopping"></i>
+                        </a>
+
+                        <a data-bs-toggle="offcanvas" href="#login" role="button"
+                            aria-controls="offcanvasExample">الدخول
+                            <i class="fa-solid fa-user"></i>
+                        </a>
+
+                        <a href="">المفضلة
+                            <i class="fa-solid fa-heart"></i>
+                        </a>
+
+                    </div>
+                </div>
+            </div>
+
+        </div>
+        <div class="buttom-header">
+            <nav class="navbar navbar-expand-lg ">
+                <div class="container">
+                    <!-- <a class="navbar-brand" href="#">Navbar</a> -->
+                    <button class="navbar-toggler menu-icon" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                        aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div>
+                        <button class="navbar-toggler menu-icon" type="button" data-bs-toggle="offcanvas" href="#cart">
+                            <i class="fa-solid fa-cart-shopping"></i>
+                        </button>
+                        <button class="navbar-toggler menu-icon" type="button" data-bs-toggle="offcanvas" href="#login">
+                            <i class="fa-solid fa-user"></i>
+                        </button>
+                    </div>
+                    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                        <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                            <li class="nav-item">
+                                <a class="nav-link active" aria-current="page" href="index.html">الرئيسية</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="category.html">العطورات الفاخرة</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="category.html">العطورات الرجالية</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="category.html">العطورات النسائية</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="category.html">البخور والعود</a>
+                            </li>
+
+                        </ul>
+
+                    </div>
+                </div>
+            </nav>
+        </div>
+
+        <!-- login -->
+        <div class="offcanvas offcanvas-end" tabindex="-1" id="login" aria-labelledby="offcanvasExampleLabel">
+            <div class="offcanvas-header">
+                <h5 class="offcanvas-title" id="login">التسجيل</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+            </div>
+            <div class="offcanvas-body mini-login">
+                <form>
+                    <div class="mb-3">
+                        <label for="email" class="form-label">البريد الإلكتروني</label>
+                        <input type="email" class="form-control" id="email" aria-describedby="emailHelp">
+                        <div id="emailHelp" class="form-text">لن نشارك بريدك الإلكتروني مع أي شخص آحر.</div>
+                    </div>
+                    <div class="mb-3">
+                        <label for="password" class="form-label">كلمة السر</label>
+                        <input type="password" class="form-control" id="password">
+                    </div>
+                    <div class="mb-3 form-check">
+                        <input type="checkbox" class="form-check-input" id="exampleCheck1">
+                        <label class="form-check-label" for="exampleCheck1">حفظ البيانات</label>
+                    </div>
+                    <button type="submit" class="btn btn-primary w-100">تسجيل الدخول</button>
+                </form>
+                <div class="alert alert-danger my-3 text-center">
+                    <a href="">هل نسيت كلمة المرور؟</a>
+                </div>
+                <hr>
+                <div class="text-center mt-5">
+                    <i class="fa-regular fa-circle-user fa-3x"></i>
+                    <p>لا املك حساب</p>
+                    <a href="" class="btn btn-danger w-100 text-white">إنشاء حساب جديد</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="bunner">
+        <h1 class="section-title">العطور الفاخرة</h1>
+    </section>
+    <div class="container mt-5">
+        <button class="btn btn-primary filter-button-for-mob position-relative d-block d-md-none d-flex" type="button" data-bs-toggle="offcanvas"
+            data-bs-target="#cartOffcanvas" aria-controls="cartOffcanvas">
+
+            <i class="fa-solid fa-filter"></i>
+
+        </button>
+        <div class="row">
+            <div class="col-md-3 d-none d-md-block">
+                <div class="flteer sticky-lg-top">
+                    <h4 class="title-filteer">فلترة عن طريق البحث</h4>
+                    <input type="text" class="form-control" placeholder="اكتب اسم المنتج">
+                    <select name="" id="" class="form-select mt-3">
+                        <option value="">للرجال</option>
+                        <option value="">للنساء</option>
+                        <option value="">للطرفين</option>
+
+                    </select>
+                    <hr>
+                    <h4 class="title-filteer">الفئات</h4>
+                    <div class="filter-radio d-flex flex-column gap-3">
+                        <div>
+                            <input name="category" type="radio" class="form-check-input">
+                            <label for="" class="form-label">عطور للرجال</label>
+                        </div>
+                        <div>
+                            <input name="category" type="radio" class="form-check-input">
+                            <label for="" class="form-label">عطور للنساء</label>
+                        </div>
+                        <div>
+                            <input name="category" type="radio" class="form-check-input">
+                            <label for="" class="form-label">عطور للطرفين</label>
+                        </div>
+                    </div>
+                    <hr>
+                    <h4 class="title-filteer">السعر</h4>
+                    <div class="filter-radio d-flex flex-column gap-3">
+                        <div>
+                            <input name="category" type="radio" class="form-check-input">
+                            <label for="" class="form-label">أقل من 100$</label>
+                        </div>
+                        <div>
+                            <input name="category" type="radio" class="form-check-input">
+                            <label for="" class="form-label">بين 100$ إلى 200$</label>
+                        </div>
+                        <div>
+                            <input name="category" type="radio" class="form-check-input">
+                            <label for="" class="form-label">أكثر من 200$</label>
+                        </div>
+                    </div>
+                </div>
+                <!-- filteer -->
+
+            </div>
+
+            <div class="offcanvas offcanvas-start" tabindex="-1" id="cartOffcanvas"
+                aria-labelledby="cartOffcanvasLabel">
+
+                <div class="offcanvas-header">
+                    <h5 class="offcanvas-title" id="cartOffcanvasLabel">الفلـــترة</h5>
+                    <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas"
+                        aria-label="إغلاق"></button>
+                </div>
+
+                <div class="offcanvas-body">
+                    <div class="flteer sticky-lg-top">
+                        <h4 class="title-filteer">فلترة عن طريق البحث</h4>
+                        <input type="text" class="form-control" placeholder="اكتب اسم المنتج">
+                        <select name="" id="" class="form-select mt-3">
+                            <option value="">للرجال</option>
+                            <option value="">للنساء</option>
+                            <option value="">للطرفين</option>
+
+                        </select>
+                        <hr>
+                        <h4 class="title-filteer">الفئات</h4>
+                        <div class="filter-radio d-flex flex-column gap-3">
+                            <div>
+                                <input name="category" type="radio" class="form-check-input">
+                                <label for="" class="form-label">عطور للرجال</label>
+                            </div>
+                            <div>
+                                <input name="category" type="radio" class="form-check-input">
+                                <label for="" class="form-label">عطور للنساء</label>
+                            </div>
+                            <div>
+                                <input name="category" type="radio" class="form-check-input">
+                                <label for="" class="form-label">عطور للطرفين</label>
+                            </div>
+                        </div>
+                        <hr>
+                        <h4 class="title-filteer">السعر</h4>
+                        <div class="filter-radio d-flex flex-column gap-3">
+                            <div>
+                                <input name="category" type="radio" class="form-check-input">
+                                <label for="" class="form-label">أقل من 100$</label>
+                            </div>
+                            <div>
+                                <input name="category" type="radio" class="form-check-input">
+                                <label for="" class="form-label">بين 100$ إلى 200$</label>
+                            </div>
+                            <div>
+                                <input name="category" type="radio" class="form-check-input">
+                                <label for="" class="form-label">أكثر من 200$</label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                   
+            </div>
+<div class="col-md-9">
+
+            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3">
+                <div class="col product man">
+                    <div class="card ">
+                        <div class="quick-icons">
+                            <a href="#quick-product1" title="البحث السريع" data-bs-toggle="modal"><i
+                                    class="fa-solid fa-eye"></i></a>
+                            <a href=""><i class="fa-regular fa-heart"></i></a>
+                        </div>
+                        <a href="product.html">
+                            <img src="images/products/product1.jpg" class="img-fluid" alt="">
+                        </a>
+                        <div class="product-info">
+                            <h4 class="">عـطـر وود
+                            </h4>
+                            <div class="price"><span>23.99$</span>
+                            </div>
+                            <button onclick="alert ('تم إضافة العنصر بنجاح')" class="btn-perfume w-100"><i
+                                    class="fa-solid fa-cart-arrow-down"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="col product woman">
+                    <div class="card">
+                        <div class="quick-icons">
+                            <a href="#quick-product2" title="البحث السريع" data-bs-toggle="modal"><i
+                                    class="fa-solid fa-eye"></i></a>
+                            <a href=""><i class="fa-regular fa-heart"></i></a>
+                        </div>
+                        <a href="product.html">
+                            <img src="images/products/product2.jpg" class="img-fluid" alt="">
+                        </a>
+                        <div class="product-info">
+                            <h4 class="">عـطـر تالا
+                            </h4>
+                            <div class="price"><span>20.99$</span>
+                            </div>
+                            <button onclick="alert ('تم إضافة العنصر بنجاح')" class="btn-perfume w-100"><i
+                                    class="fa-solid fa-cart-arrow-down"></i>
+
+                        </div>
+
+                    </div>
+                </div>
+                <div class="col product man">
+                    <div class="card">
+                        <div class="quick-icons">
+                            <a href="#quick-product3" title="البحث السريع" data-bs-toggle="modal"><i
+                                    class="fa-solid fa-eye"></i></a>
+                            <a href=""><i class="fa-regular fa-heart"></i></a>
+                        </div>
+                        <a href="product.html">
+                            <img src="images/products/product3.jpg" class="img-fluid" alt="">
+                        </a>
+
+                        <div class="product-info">
+                            <h4 class="">عـطـر كوير
+                            </h4>
+                            <div class="price"><span>13.99$</span>
+                            </div>
+                            <button onclick="alert ('تم إضافة العنصر بنجاح')" class="btn-perfume w-100"><i
+                                    class="fa-solid fa-cart-arrow-down"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="col product man">
+                    <div class="card">
+                        <div class="quick-icons">
+                            <a href="#quick-product4" title="البحث السريع" data-bs-toggle="modal"><i
+                                    class="fa-solid fa-eye"></i></a>
+                            <a href=""><i class="fa-regular fa-heart"></i></a>
+                        </div>
+                        <a href="product.html"><img src="images/products/product4.jpg" class="img-fluid" alt=""></a>
+
+                        <div class="product-info">
+                            <h4 class="">عـطـر آيس
+                            </h4>
+                            <div class="price"><span>22.99$</span>
+                            </div>
+                            <button onclick="alert ('تم إضافة العنصر بنجاح')" class="btn-perfume w-100"><i
+                                    class="fa-solid fa-cart-arrow-down"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="col product woman">
+                    <div class="card">
+                        <div class="quick-icons">
+                            <a href="#quick-product5" title="البحث السريع" data-bs-toggle="modal"><i
+                                    class="fa-solid fa-eye"></i></a>
+                            <a href=""><i class="fa-regular fa-heart"></i></a>
+                        </div>
+                        <a href="product.html"><img src="images/products/product5.jpg" class="img-fluid" alt=""></a>
+
+                        <div class="product-info">
+                            <h4 class="">عـطـر رجوك
+                            </h4>
+                            <div class="price"><span>122$</span>
+                            </div>
+                            <button onclick="alert ('تم إضافة العنصر بنجاح')" class="btn-perfume w-100"><i
+                                    class="fa-solid fa-cart-arrow-down"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="col product man">
+                    <div class="card">
+                        <div class="quick-icons">
+                            <a href="#quick-product6" title="البحث السريع" data-bs-toggle="modal"><i
+                                    class="fa-solid fa-eye"></i></a>
+                            <a href=""><i class="fa-regular fa-heart"></i></a>
+                        </div>
+                        <a href="product.html"><img src="images/products/product6.jpg" class="img-fluid" alt=""></a>
+
+                        <div class="product-info">
+                            <h4 class="">عـطـر ميسترال
+                            </h4>
+                            <div class="price"><span>38.99$</span>
+                            </div>
+                            <button onclick="alert ('تم إضافة العنصر بنجاح')" class="btn-perfume w-100"><i
+                                    class="fa-solid fa-cart-arrow-down"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="col product woman">
+                    <div class="card">
+                        <div class="quick-icons">
+                            <a href="#quick-product7" title="البحث السريع" data-bs-toggle="modal"><i
+                                    class="fa-solid fa-eye"></i></a>
+                            <a href=""><i class="fa-regular fa-heart"></i></a>
+                        </div>
+                        <a href="product.html"> <img src="images/products/product7.jpg" class="img-fluid" alt=""></a>
+
+                        <div class="product-info">
+                            <h4 class="">عـطـر بريستيح
+                            </h4>
+                            <div class="price"><span>199$</span>
+                            </div>
+                            <button onclick="alert ('تم إضافة العنصر بنجاح')" class="btn-perfume w-100"><i
+                                    class="fa-solid fa-cart-arrow-down"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="col product woman">
+                    <div class="card">
+                        <div class="quick-icons">
+                            <a href="#quick-product8" title="البحث السريع" data-bs-toggle="modal"><i
+                                    class="fa-solid fa-eye"></i></a>
+                            <a href=""><i class="fa-regular fa-heart"></i></a>
+                        </div>
+                        <a href="product.html"><img src="images/products/product8.jpg" class="img-fluid" alt=""></a>
+
+                        <div class="product-info">
+                            <h4 class="">عـطـر فيولا
+                            </h4>
+                            <div class="price"><span>53.99$</span>
+                            </div>
+                            <button onclick="alert ('تم إضافة العنصر بنجاح')" class="btn-perfume w-100"><i
+                                    class="fa-solid fa-cart-arrow-down"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </div>
+        
+
+    </div>
+    </div>
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <div style="background-color: #f5f1e4;">
+        <footer>
+            <div class="container">
+                <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4">
+                    <div class="col first-f mb-3">
+                        <img class="w-50 mb-3" src="images/logo/logo1.jpg" alt="logo">
+                        <p>أفخم متجر عطور في الشرق الاوسط </p>
+                        <ul class="navbar-nav">
+                            <li><i class="fa-solid fa-location-dot"></i>syria-homs</li>
+                            <li><i class="fa-solid fa-phone"></i>0941410355</li>
+                            <li><i class="fa-solid fa-envelope"></i>rabee@gmail.com</li>
+                        </ul>
+                    </div>
+                    <div class="col mb-3">
+                        <h3>أهم الروابط</h3>
+                        <ul class="navbar-nav a-foot">
+                            <li><a href="">الرئيسية</a></li>
+                            <li><a href="">العطور الفاخرة</a></li>
+                            <li><a href="">عطور للرجال</a></li>
+                            <li><a href="">عطور للنساء</a></li>
+                        </ul>
+                    </div>
+                    <div class="col mb-3">
+                        <h3>تصفح موقعنا </h3>
+                        <ul class="navbar-nav a-foot">
+                            <li><a href="">أحدث العطور</a></li>
+                            <li><a href="">الأكثر مبيعا</a></li>
+                            <li><a href="">الباقات والعروض</a></li>
+                            <li><a href="">زبوت عطرية</a></li>
+                        </ul>
+                    </div>
+                    <div class="col">
+                        <h3>أهم الملاحظات</h3>
+                        <form action="">
+                            <input type="text" placeholder="الرجاء كتابة الملاحظات" class="form-control w-75">
+                            <button class="btn btn-foot w-75 "> إرسال</button>
+
+                        </form>
+                    </div>
+                </div>
+                <div class="row row-cols-1 row-cols-md-2 mt-3 ">
+                    <div class="col">
+                        <img src="images/payments.png" alt="">
+                    </div>
+                    <div class="col d-flex justify-content-end">
+                        <p class="text-white text-center mt-3">جميع الحقوق محفوظة &copy; لمتجر إيسينسيا للعطور 2025</p>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- cart -->
+    <div class="offcanvas offcanvas-start" tabindex="-1" id="cart" aria-labelledby="offcanvasExampleLabel">
+        <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="cart">السلة</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+            <div class="row row-cols-1 w-100 row-mini-card">
+                <div class="col mini-card d-flex justify-content-between align-items-center">
+                    <img src="images/products/product1.jpg" class="img-fluid w-25" alt="">
+                    <p>عطر وود</p>
+
+                    <div class="btns d-flex gap-2 mb-3">
+                        <div class="btn-group  btns-qualtity btns-mini">
+                            <button type="button" class="btn ">+</button>
+                            <button type="button" class="btn ">1</button>
+                            <button type="button" class="btn ">-</button>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="col mini-card d-flex justify-content-between align-items-center">
+                    <img src="images/products/product2.jpg" class="img-fluid w-25" alt="">
+                    <p>عطر تالا</p>
+
+                    <div class="btns d-flex gap-2 mb-3">
+                        <div class="btn-group  btns-qualtity btns-mini">
+                            <button type="button" class="btn ">+</button>
+                            <button type="button" class="btn ">1</button>
+                            <button type="button" class="btn ">-</button>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="col mini-card d-flex justify-content-between align-items-center">
+                    <img src="images/products/product3.jpg" class="img-fluid w-25" alt="">
+                    <p>عطر كوير</p>
+
+                    <div class="btns d-flex gap-2 mb-3">
+                        <div class="btn-group  btns-qualtity btns-mini">
+                            <button type="button" class="btn ">+</button>
+                            <button type="button" class="btn ">1</button>
+                            <button type="button" class="btn ">-</button>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="col mini-card d-flex justify-content-between align-items-center">
+                    <img src="images/products/product4.jpg" class="img-fluid w-25" alt="">
+                    <p>عطر آيس</p>
+
+                    <div class="btns d-flex gap-2 mb-3">
+                        <div class="btn-group  btns-qualtity btns-mini">
+                            <button type="button" class="btn ">+</button>
+                            <button type="button" class="btn ">1</button>
+                            <button type="button" class="btn ">-</button>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+            <div class="d-flex flex-column gap-3">
+                <p class="alert alert-danger p-3 my-3 text-center">المجموع: 250$ فقط لا غير</p>
+                <button class="btn btn-primary w-100">عرض السلة</button>
+                <button class="btn btn-danger w-100">طرق الدفع</button>
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+    <!-- quick-product -->
+    <div class="modal  fade" id="quick-product1" aria-hidden="true" aria-labelledby="exampleModalToggleLabel"
+        tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="exampleModalToggleLabel">عطر وود</h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row row-cols-1 row-cols-md-2">
+                        <div class="col">
+                            <img src="images/products/product1.jpg" class="img-fluid" alt="">
+                        </div>
+                        <div class="col">
+                            <img src="images/logo/logo1.jpg" width="70px" class="img-fluid" alt="">
+                            <h1 class="section-modal-title mt-3">
+                                عطر وود</h1>
+                            <p class="product-desc">
+                                "للأرواح التي تعشق العمق والأصالة. وود ليس مجرد عطر، بل رحلة عبر غابات عتيقة، حيث يلتقي
+                                العود الفاخر بأدفأ التوابل. إنه توقيع الرجل الواثق والمرأة ذات الحضور المهيب."
+                                يمنحك وود مزيج غني ودافئ يفيض بالثبات، ليترك خلفك أثرًا لا يُنسى من
+                                الخشب الثمين والفخامة النقية."."
+                            </p>
+                            <div class="price-modal mb-3"><span>23.99$</span>
+                            </div>
+                            <div class="btns d-flex gap-2 mb-3">
+                                <div class="btn-group  btns-qualtity">
+                                    <button type="button" class="btn ">+</button>
+                                    <button type="button" class="btn ">1</button>
+                                    <button type="button" class="btn ">-</button>
+                                </div>
+                                <div class="btns filter-button-group f-b-g-modal">
+                                    <button class="btn btn-danger "> إضافة الى السلة</button>
+
+                                </div>
+                            </div>
+                            <hr>
+                            <div class="share">
+                                <span>شارك عبر</span>
+                                <div class="share-icons d-inline-flex gap-2">
+                                    <i class="fa-brands fa-facebook"></i>
+                                    <i class="fa-brands fa-whatsapp"></i>
+                                    <i class="fa-brands fa-instagram"></i>
+                                    <i class="fa-brands fa-x-twitter"></i>
+                                    <i class="fa-brands fa-linkedin-in"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- quick-product -->
+    <div class="modal  fade" id="quick-product2" aria-hidden="true" aria-labelledby="exampleModalToggleLabel"
+        tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="exampleModalToggleLabel">عطر تالا</h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row row-cols-1 row-cols-md-2">
+                        <div class="col">
+                            <img src="images/products/product2.jpg" class="img-fluid" alt="">
+                        </div>
+                        <div class="col">
+                            <img src="images/logo/logo1.jpg" width="70px" class="img-fluid" alt="">
+                            <h1 class="section-modal-title mt-3">
+                                عطر تالا</h1>
+                            <p class="product-desc">
+                                تألقي بعبق الأنوثة المطلقة مع تالا. نفحات زهرية فاتنة تتشابك مع لمسة مسك ناعمة، لتخلق
+                                هالة من الرقي والجاذبية الهادئة. إنه العطر الذي يروي قصص الجمال والبهاء.
+                                تالا هو جوهرة تتلألأ على بشرتك، مزيج منعش ومثير يجسد الأناقة الرقيقة
+                                والبهجة الخالصة. </p>
+                            <div class="price-modal mb-3"><span>23.99$</span>
+                            </div>
+                            <div class="btns d-flex gap-2 mb-3">
+                                <div class="btn-group  btns-qualtity">
+                                    <button type="button" class="btn ">+</button>
+                                    <button type="button" class="btn ">1</button>
+                                    <button type="button" class="btn ">-</button>
+                                </div>
+                                <div class="btns filter-button-group f-b-g-modal">
+                                    <button class="btn btn-danger "> إضافة الى السلة</button>
+
+                                </div>
+                            </div>
+                            <hr>
+                            <div class="share">
+                                <span>شارك عبر</span>
+                                <div class="share-icons d-inline-flex gap-2">
+                                    <i class="fa-brands fa-facebook"></i>
+                                    <i class="fa-brands fa-whatsapp"></i>
+                                    <i class="fa-brands fa-instagram"></i>
+                                    <i class="fa-brands fa-x-twitter"></i>
+                                    <i class="fa-brands fa-linkedin-in"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- quick-product -->
+    <div class="modal  fade" id="quick-product3" aria-hidden="true" aria-labelledby="exampleModalToggleLabel"
+        tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="exampleModalToggleLabel">عطر كوير</h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row row-cols-1 row-cols-md-2">
+                        <div class="col">
+                            <img src="images/products/product3.jpg" class="img-fluid" alt="">
+                        </div>
+                        <div class="col">
+                            <img src="images/logo/logo1.jpg" width="70px" class="img-fluid" alt="">
+                            <h1 class="section-modal-title mt-3">
+                                عطر كوير</h1>
+                            <p class="product-desc">
+                                لأولئك الذين يختارون التميز. كوير يمزج بين قوة الجلد المدبوغ الفاخر ونعومة العنبر الدافئ
+                                ليصنع عطرًا جريئًا وفريدًا. إنه عطر الشخصيات المؤثرة التي لا تخشى لفت الانتباه.
+                                كوير: الفخامة الجريئة. تركيبة عطرية آسرة تمنحك إحساسًا بالثقة المطلقة والسيطرة، ليصبح
+                                جزءًا لا يتجزأ من أناقتك الراقية والمتمردة. </p>
+                            <div class="price-modal mb-3"><span>23.99$</span>
+                            </div>
+                            <div class="btns d-flex gap-2 mb-3">
+                                <div class="btn-group  btns-qualtity">
+                                    <button type="button" class="btn ">+</button>
+                                    <button type="button" class="btn ">1</button>
+                                    <button type="button" class="btn ">-</button>
+                                </div>
+                                <div class="btns filter-button-group f-b-g-modal">
+                                    <button class="btn btn-danger "> إضافة الى السلة</button>
+
+                                </div>
+                            </div>
+                            <hr>
+                            <div class="share">
+                                <span>شارك عبر</span>
+                                <div class="share-icons d-inline-flex gap-2">
+                                    <i class="fa-brands fa-facebook"></i>
+                                    <i class="fa-brands fa-whatsapp"></i>
+                                    <i class="fa-brands fa-instagram"></i>
+                                    <i class="fa-brands fa-x-twitter"></i>
+                                    <i class="fa-brands fa-linkedin-in"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- quick-product -->
+    <div class="modal  fade" id="quick-product4" aria-hidden="true" aria-labelledby="exampleModalToggleLabel"
+        tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="exampleModalToggleLabel">عطر آيس</h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row row-cols-1 row-cols-md-2">
+                        <div class="col">
+                            <img src="images/products/product4.jpg" class="img-fluid" alt="">
+                        </div>
+                        <div class="col">
+                            <img src="images/logo/logo1.jpg" width="70px" class="img-fluid" alt="">
+                            <h1 class="section-modal-title mt-3">
+                                عطر آيس</h1>
+                            <p class="product-desc">
+                                انتعاش الأناقة. آيس يجسد الانتعاش الفوري مع نفحاته الحمضية النقية وقلبه المائي البارد.
+                                مثالي لجوهر النشاط والرقي العصري. إنه العطر الذي يكسر الروتين.
+                                فيض من الحيوية! مع آيس، استمتع بلمسة باردة ومنعشة تدوم، تذكرك بصفاء السماء والطاقة
+                                المتجددة. عطر النقاء والوضوح. </p>
+                            <div class="price-modal mb-3"><span>23.99$</span>
+                            </div>
+                            <div class="btns d-flex gap-2 mb-3">
+                                <div class="btn-group  btns-qualtity">
+                                    <button type="button" class="btn ">+</button>
+                                    <button type="button" class="btn ">1</button>
+                                    <button type="button" class="btn ">-</button>
+                                </div>
+                                <div class="btns filter-button-group f-b-g-modal">
+                                    <button class="btn btn-danger "> إضافة الى السلة</button>
+
+                                </div>
+                            </div>
+                            <hr>
+                            <div class="share">
+                                <span>شارك عبر</span>
+                                <div class="share-icons d-inline-flex gap-2">
+                                    <i class="fa-brands fa-facebook"></i>
+                                    <i class="fa-brands fa-whatsapp"></i>
+                                    <i class="fa-brands fa-instagram"></i>
+                                    <i class="fa-brands fa-x-twitter"></i>
+                                    <i class="fa-brands fa-linkedin-in"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- quick-product -->
+    <div class="modal  fade" id="quick-product5" aria-hidden="true" aria-labelledby="exampleModalToggleLabel"
+        tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="exampleModalToggleLabel">عطر رجوك</h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row row-cols-1 row-cols-md-2">
+                        <div class="col">
+                            <img src="images/products/product5.jpg" class="img-fluid" alt="">
+                        </div>
+                        <div class="col">
+                            <img src="images/logo/logo1.jpg" width="70px" class="img-fluid" alt="">
+                            <h1 class="section-modal-title mt-3">
+                                عطر رجوك</h1>
+                            <p class="product-desc">
+                                تراث ملكي يفوح! رجوك هو احتفال بالعطور الشرقية الأصيلة، حيث يلتقي العود المعتق بـالورد
+                                الدمشقي ودفء البخور. إنه عطر الأمراء والسادة، رمز الهيبة والجلال.
+                                اختيار الأذواق الرفيعة. رجوك يقدم لك تجربة عطرية غنية ومعقدة، تترك أثراً عميقاً من
+                                الفخامة الشرقية العريقة والذكريات الخالدة. </p>
+                            <div class="price-modal mb-3"><span>23.99$</span>
+                            </div>
+                            <div class="btns d-flex gap-2 mb-3">
+                                <div class="btn-group  btns-qualtity">
+                                    <button type="button" class="btn ">+</button>
+                                    <button type="button" class="btn ">1</button>
+                                    <button type="button" class="btn ">-</button>
+                                </div>
+                                <div class="btns filter-button-group f-b-g-modal">
+                                    <button class="btn btn-danger "> إضافة الى السلة</button>
+
+                                </div>
+                            </div>
+                            <hr>
+                            <div class="share">
+                                <span>شارك عبر</span>
+                                <div class="share-icons d-inline-flex gap-2">
+                                    <i class="fa-brands fa-facebook"></i>
+                                    <i class="fa-brands fa-whatsapp"></i>
+                                    <i class="fa-brands fa-instagram"></i>
+                                    <i class="fa-brands fa-x-twitter"></i>
+                                    <i class="fa-brands fa-linkedin-in"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- quick-product -->
+    <div class="modal  fade" id="quick-product6" aria-hidden="true" aria-labelledby="exampleModalToggleLabel"
+        tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="exampleModalToggleLabel">عطر ميسترال</h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row row-cols-1 row-cols-md-2">
+                        <div class="col">
+                            <img src="images/products/product6.jpg" class="img-fluid" alt="">
+                        </div>
+                        <div class="col">
+                            <img src="images/logo/logo1.jpg" width="70px" class="img-fluid" alt="">
+                            <h1 class="section-modal-title mt-3">
+                                عطر ميسترال</h1>
+                            <p class="product-desc">
+                                مثل نسيم البحر الأبيض المتوسط الهادئ. ميسترال يأسرك بنفحات أعشاب عطرية وحمضيات بحرية
+                                منعشة. إنه العطر المثالي ليومك، يمنحك شعوراً بالحرية والانطلاق."
+                                "استنشق الانتعاش والرقي. ميسترال هو توازن مثالي بين الدفء والانتعاش، عطر يوقظ حواسك
+                                ويجعلك مستعداً لـمغامرة أنيقة."
+                            </p>
+                            <div class="price-modal mb-3"><span>23.99$</span>
+                            </div>
+                            <div class="btns d-flex gap-2 mb-3">
+                                <div class="btn-group  btns-qualtity">
+                                    <button type="button" class="btn ">+</button>
+                                    <button type="button" class="btn ">1</button>
+                                    <button type="button" class="btn ">-</button>
+                                </div>
+                                <div class="btns filter-button-group f-b-g-modal">
+                                    <button class="btn btn-danger "> إضافة الى السلة</button>
+
+                                </div>
+                            </div>
+                            <hr>
+                            <div class="share">
+                                <span>شارك عبر</span>
+                                <div class="share-icons d-inline-flex gap-2">
+                                    <i class="fa-brands fa-facebook"></i>
+                                    <i class="fa-brands fa-whatsapp"></i>
+                                    <i class="fa-brands fa-instagram"></i>
+                                    <i class="fa-brands fa-x-twitter"></i>
+                                    <i class="fa-brands fa-linkedin-in"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- quick-product -->
+    <div class="modal  fade" id="quick-product7" aria-hidden="true" aria-labelledby="exampleModalToggleLabel"
+        tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="exampleModalToggleLabel">عطر بريستيج</h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row row-cols-1 row-cols-md-2">
+                        <div class="col">
+                            <img src="images/products/product7.jpg" class="img-fluid" alt="">
+                        </div>
+                        <div class="col">
+                            <img src="images/logo/logo1.jpg" width="70px" class="img-fluid" alt="">
+                            <h1 class="section-modal-title mt-3">
+                                عطر بريستيج</h1>
+                            <p class="product-desc">
+                                برستيج: لا شيء يضاهي اسمه. صُمم هذا العطر ليكون بيانك الشخصي للفخامة. مزيج من أنقى
+                                خلاصات العنبر والباتشولي يمنحك حضوراً استثنائياً لا يقاوم. بريستيج يقدم لك تجربة عطرية
+                                غنية ومعقدة، تترك أثراً عميقاً من
+                                الفخامة الشرقية العريقة والذكريات الخالدة. عطر النخبة بامتياز."
+                            </p>
+                            <div class="price-modal mb-3"><span>23.99$</span>
+                            </div>
+                            <div class="btns d-flex gap-2 mb-3">
+                                <div class="btn-group  btns-qualtity">
+                                    <button type="button" class="btn ">+</button>
+                                    <button type="button" class="btn ">1</button>
+                                    <button type="button" class="btn ">-</button>
+                                </div>
+                                <div class="btns filter-button-group f-b-g-modal">
+                                    <button class="btn btn-danger "> إضافة الى السلة</button>
+
+                                </div>
+                            </div>
+                            <hr>
+                            <div class="share">
+                                <span>شارك عبر</span>
+                                <div class="share-icons d-inline-flex gap-2">
+                                    <i class="fa-brands fa-facebook"></i>
+                                    <i class="fa-brands fa-whatsapp"></i>
+                                    <i class="fa-brands fa-instagram"></i>
+                                    <i class="fa-brands fa-x-twitter"></i>
+                                    <i class="fa-brands fa-linkedin-in"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- quick-product -->
+    <div class="modal  fade" id="quick-product8" aria-hidden="true" aria-labelledby="exampleModalToggleLabel"
+        tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="exampleModalToggleLabel">عطر فيولا</h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row row-cols-1 row-cols-md-2">
+                        <div class="col">
+                            <img src="images/products/product8.jpg" class="img-fluid" alt="">
+                        </div>
+                        <div class="col">
+                            <img src="images/logo/logo1.jpg" width="70px" class="img-fluid" alt="">
+                            <h1 class="section-modal-title mt-3">
+                                عطر فيولا</h1>
+                            <p class="product-desc">
+                                غموض الأنوثة الساحر. فيولا عطر زهري-فاكهي يجمع بين عبق زهور البنفسج ودفء الفانيليا ليكشف
+                                عن جاذبية رقيقة ومختلفة. إنه سحر الأنوثة الذي يُحكى ولا يُرى.
+                                دع عطر فيولا يكون توقيعك. رائحة ناعمة وقوية في آن واحد، تمنحك شعوراً بالثقة والجاذبية
+                                الغامضة. عبير يدوم طويلاً مثل ذكرياتك الجميلة.
+                            </p>
+                            <div class="price-modal mb-3"><span>23.99$</span>
+                            </div>
+                            <div class="btns d-flex gap-2 mb-3">
+                                <div class="btn-group  btns-qualtity">
+                                    <button type="button" class="btn ">+</button>
+                                    <button type="button" class="btn ">1</button>
+                                    <button type="button" class="btn ">-</button>
+                                </div>
+                                <div class="btns filter-button-group f-b-g-modal">
+                                    <button class="btn btn-danger "> إضافة الى السلة</button>
+
+                                </div>
+                            </div>
+                            <hr>
+                            <div class="share">
+                                <span>شارك عبر</span>
+                                <div class="share-icons d-inline-flex gap-2">
+                                    <i class="fa-brands fa-facebook"></i>
+                                    <i class="fa-brands fa-whatsapp"></i>
+                                    <i class="fa-brands fa-instagram"></i>
+                                    <i class="fa-brands fa-x-twitter"></i>
+                                    <i class="fa-brands fa-linkedin-in"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"
+        integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script src="https://unpkg.com/isotope-layout@3/dist/isotope.pkgd.min.js"></script>
+    <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+    <script src="js/bootstraps.js"></script>
+    <script src="js/script.js"></script>
+    <script>
+        var luxurySwiper = new Swiper('.luxury-swiper', {
+            slidesPerView: 1,
+            spaceBetween: 20,
+            loop: true,
+            autoplay: {
+                delay: 4000,
+                disableOnInteraction: false,
+            },
+            pagination: {
+                el: '.luxury-pagination',
+                clickable: true,
+            },
+            navigation: {
+                nextEl: '.luxury-next',
+                prevEl: '.luxury-prev',
+            },
+            breakpoints: {
+                640: {
+                    slidesPerView: 2,
+                    spaceBetween: 20,
+                },
+                768: {
+                    slidesPerView: 3,
+                    spaceBetween: 25,
+                },
+                1024: {
+                    slidesPerView: 4,
+                    spaceBetween: 30,
+                },
+            }
+        });
+    </script>
+
+</body>
+
+</html>

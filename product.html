@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+<html lang="en" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STORE | PRODUCT</title>
+    <link rel="icon" href="images/logo/logo.jpg">
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/bootstraps.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+</head>
+
+<body>
+    <header>
+        <div class="top-header d-flex py-2 ">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-6 col-md-4">
+                        <a href="">
+                            <img src="images/logo/logo1.jpg" width="150px" alt="">
+                        </a>
+                    </div>
+                    <div class="col-6 col-md-4">
+                        <input type="text" placeholder="البحث" class="form-control">
+                    </div>
+                    <div class="col-md-4 left-header align-items-center d-none d-lg-flex justify-content-center">
+                        <a data-bs-toggle="offcanvas" href="#cart" role="button" aria-controls="offcanvasExample">سلة
+                            <i class="fa-solid fa-cart-shopping"></i>
+                        </a>
+
+                        <a data-bs-toggle="offcanvas" href="#login" role="button"
+                            aria-controls="offcanvasExample">الدخول
+                            <i class="fa-solid fa-user"></i>
+                        </a>
+
+                        <a href="">المفضلة
+                            <i class="fa-solid fa-heart"></i>
+                        </a>
+
+                    </div>
+                </div>
+            </div>
+
+        </div>
+        <div class="buttom-header">
+            <nav class="navbar navbar-expand-lg ">
+                <div class="container">
+                    <!-- <a class="navbar-brand" href="#">Navbar</a> -->
+                    <button class="navbar-toggler menu-icon" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                        aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div>
+                        <button class="navbar-toggler menu-icon" type="button" data-bs-toggle="offcanvas" href="#cart">
+                            <i class="fa-solid fa-cart-shopping"></i>
+                        </button>
+                        <button class="navbar-toggler menu-icon" type="button" data-bs-toggle="offcanvas" href="#login">
+                            <i class="fa-solid fa-user"></i>
+                        </button>
+                    </div>
+                    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                        <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                            <li class="nav-item">
+                                <a class="nav-link active" aria-current="page" href="index.html">الرئيسية</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="category.html">العطورات الفاخرة</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="category.html">العطورات الرجالية</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="category.html">العطورات النسائية</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="category.html">البخور والعود</a>
+                            </li>
+
+                        </ul>
+
+                    </div>
+                </div>
+            </nav>
+        </div>
+        <!-- cart -->
+        <div class="offcanvas offcanvas-start" tabindex="-1" id="cart" aria-labelledby="offcanvasExampleLabel">
+            <div class="offcanvas-header">
+                <h5 class="offcanvas-title" id="cart">السلة</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+            </div>
+            <div class="offcanvas-body">
+                <div class="row row-cols-1 w-100 row-mini-card">
+                    <div class="col mini-card d-flex justify-content-between align-items-center">
+                        <img src="images/products/product1.jpg" class="img-fluid w-25" alt="">
+                        <p>عطر وود</p>
+
+                        <div class="btns d-flex gap-2 mb-3">
+                            <div class="btn-group  btns-qualtity btns-mini">
+                                <button type="button" class="btn ">+</button>
+                                <button type="button" class="btn ">1</button>
+                                <button type="button" class="btn ">-</button>
+                            </div>
+
+                        </div>
+                    </div>
+                    <div class="col mini-card d-flex justify-content-between align-items-center">
+                        <img src="images/products/product2.jpg" class="img-fluid w-25" alt="">
+                        <p>عطر تالا</p>
+
+                        <div class="btns d-flex gap-2 mb-3">
+                            <div class="btn-group  btns-qualtity btns-mini">
+                                <button type="button" class="btn ">+</button>
+                                <button type="button" class="btn ">1</button>
+                                <button type="button" class="btn ">-</button>
+                            </div>
+
+                        </div>
+                    </div>
+                    <div class="col mini-card d-flex justify-content-between align-items-center">
+                        <img src="images/products/product3.jpg" class="img-fluid w-25" alt="">
+                        <p>عطر كوير</p>
+
+                        <div class="btns d-flex gap-2 mb-3">
+                            <div class="btn-group  btns-qualtity btns-mini">
+                                <button type="button" class="btn ">+</button>
+                                <button type="button" class="btn ">1</button>
+                                <button type="button" class="btn ">-</button>
+                            </div>
+
+                        </div>
+                    </div>
+                    <div class="col mini-card d-flex justify-content-between align-items-center">
+                        <img src="images/products/product4.jpg" class="img-fluid w-25" alt="">
+                        <p>عطر آيس</p>
+
+                        <div class="btns d-flex gap-2 mb-3">
+                            <div class="btn-group  btns-qualtity btns-mini">
+                                <button type="button" class="btn ">+</button>
+                                <button type="button" class="btn ">1</button>
+                                <button type="button" class="btn ">-</button>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+                <div class="d-flex flex-column gap-3">
+                    <p class="alert alert-danger p-3 my-3 text-center">المجموع: 250$ فقط لا غير</p>
+                    <button class="btn btn-primary w-100">عرض السلة</button>
+                    <button class="btn btn-danger w-100">طرق الدفع</button>
+                </div>
+            </div>
+        </div>
+        <!-- login -->
+        <div class="offcanvas offcanvas-end" tabindex="-1" id="login" aria-labelledby="offcanvasExampleLabel">
+            <div class="offcanvas-header">
+                <h5 class="offcanvas-title" id="login">التسجيل</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+            </div>
+            <div class="offcanvas-body mini-login">
+                <form>
+                    <div class="mb-3">
+                        <label for="email" class="form-label">البريد الإلكتروني</label>
+                        <input type="email" class="form-control" id="email" aria-describedby="emailHelp">
+                        <div id="emailHelp" class="form-text">لن نشارك بريدك الإلكتروني مع أي شخص آحر.</div>
+                    </div>
+                    <div class="mb-3">
+                        <label for="password" class="form-label">كلمة السر</label>
+                        <input type="password" class="form-control" id="password">
+                    </div>
+                    <div class="mb-3 form-check">
+                        <input type="checkbox" class="form-check-input" id="exampleCheck1">
+                        <label class="form-check-label" for="exampleCheck1">حفظ البيانات</label>
+                    </div>
+                    <button type="submit" class="btn btn-primary w-100">تسجيل الدخول</button>
+                </form>
+                <div class="alert alert-danger my-3 text-center">
+                    <a href="">هل نسيت كلمة المرور؟</a>
+                </div>
+                <hr>
+                <div class="text-center mt-5">
+                    <i class="fa-regular fa-circle-user fa-3x"></i>
+                    <p>لا املك حساب</p>
+                    <a href="" class="btn btn-danger w-100 text-white">إنشاء حساب جديد</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="container my-5 ">
+        <nav style="--bs-breadcrumb-divider: '>';" aria-label="breadcrumb">
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a href="#">الرئيسية</a></li>
+                <li class="breadcrumb-item " aria-current="page"> عطور للرجال</li>
+                <li class="breadcrumb-item active" aria-current="page">عطر وود</li>
+            </ol>
+        </nav>
+        <div class="row justify-content-end">
+            <div class="col-md-4">
+                <div id="carouselExampleIndicators" class="carousel slide">
+                    <div class="carousel-indicators carousel-img-slider-product">
+                        <img data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0"
+                            class="active img-slider-product" src="images/products/product1.jpg" alt="">
+                        <img data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"
+                            class="img-slider-product" src="images/products/product1-1.jpg" alt="">
+                        <img data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"
+                            class="img-slider-product" src="images/products/product1-2.jpg" alt="">
+
+                    </div>
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <img src="images/products/product1.jpg" class="d-block w-100" alt="...">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="images/products/product1-1.jpg" class="d-block w-100" alt="...">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="images/products/product1-2.jpg" class="d-block w-100" alt="...">
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+            <div class="col-md-7">
+                <img src="images/logo/logo1.jpg" width="70px" class="img-fluid" alt="">
+                <h1 class="section-modal-title mt-3">
+                    عطر وود</h1>
+                <p class="product-desc">
+                    "للأرواح التي تعشق العمق والأصالة. وود ليس مجرد عطر، بل رحلة عبر غابات عتيقة، حيث يلتقي
+                    العود الفاخر بأدفأ التوابل. إنه توقيع الرجل الواثق والمرأة ذات الحضور المهيب."
+                    يمنحك وود مزيج غني ودافئ يفيض بالثبات، ليترك خلفك أثرًا لا يُنسى من
+                    الخشب الثمين والفخامة النقية."."
+                </p>
+                <div class="price-modal mb-3"><span>23.99$</span>
+                </div>
+                <div class="btns d-flex gap-2 mb-3">
+                    <div class="btn-group  btns-qualtity">
+                        <button type="button" class="btn ">+</button>
+                        <button type="button" class="btn ">1</button>
+                        <button type="button" class="btn ">-</button>
+                    </div>
+                    <div class="btns filter-button-group f-b-g-modal">
+                        <button class="btn btn-danger " onclick="alert('تم الاضافة الى السلة')"> إضافة الى السلة</button>
+
+                    </div>
+                </div>
+                <hr>
+                <div class="share">
+                    <span>شارك عبر</span>
+                    <div class="share-icons d-inline-flex gap-2">
+                        <i class="fa-brands fa-facebook"></i>
+                        <i class="fa-brands fa-whatsapp"></i>
+                        <i class="fa-brands fa-instagram"></i>
+                        <i class="fa-brands fa-x-twitter"></i>
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container">
+        <ul class="nav nav-tabs" id="myTab" role="tablist">
+            <li class="nav-item" role="presentation">
+                <button class="nav-link active" id="tab1-tab" data-bs-toggle="tab" data-bs-target="#tab1" type="button"
+                    role="tab" aria-controls="tab1" aria-selected="true">تفاصيل المنتج</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="tab2-tab" data-bs-toggle="tab" data-bs-target="#tab2" type="button"
+                    role="tab" aria-controls="tab2" aria-selected="false">المراجعات </button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="tab3-tab" data-bs-toggle="tab" data-bs-target="#tab3" type="button"
+                    role="tab" aria-controls="tab3" aria-selected="false">تعليمات الشحن </button>
+            </li>
+        </ul>
+
+        <div class="tab-content" id="myTabContent">
+            <div class="tab-pane fade show active" id="tab1" role="tabpanel" aria-labelledby="tab1-tab">
+                <div class="row row-cols-md-2 flex-column flex-md-row">
+                    <div class="col mt-5">
+                        <p>عطر وود من إسينسيا ليس مجرد رائحة، بل هو تجربة حسية عميقة تعكس الفخامة والرقي المطلق. يبدأ
+                            العطر بنفحات عليا منعشة وذكية، تمزج بين لمسات حمضية خفيفة وتوابل دافئة تفتح المجال أمام قلب
+                            العطر النابض. هذا التناغم الأولي يعد بلقاء مع التركيبة الغنية، حيث يتجسد الإحساس بالأناقة في
+                            كل قطرة. صُمم هذا العطر ليلائم الذوق الرفيع، وهو الخيار الأمثل لمن يقدرون الجودة الفائقة
+                            والتفرد، مما يجعله الإضافة المثالية لمجموعة إسينسيا المتميزة.
+                        </p>
+                        <p>في قلب عطر وود يكمن سر جاذبيته، وهو عبارة عن سيمفونية متقنة من الخلاصات الخشبية النادرة
+                            والفاخرة. تبرز هنا نوتات خشب الصندل الكريمي وأخشاب الأرز العميقة التي تمنح العطر طابعًا
+                            دافئًا ومغلفًا بالغموض. تتشابك هذه الأخشاب مع لمسة من الجلد المدبوغ الراقي والبتشولي الأرضي،
+                            مما يخلق عمقًا وتركيبةً معقدة تترك انطباعًا لا يُمحى. هذا التوازن بين الدفء والقوة يجسد ثقة
+                            بالنفس وهدوءًا لا مثيل له، مؤكدًا على الذوق الأنيق والمهيب لمرتديه.
+                        </p>
+                        <p>تستقر رائحة وود على قاعدة عطرية صلبة ودافئة تضمن ثباتًا استثنائيًا يدوم لساعات طويلة. تتكون
+                            هذه القاعدة من مزيج غني ومخملي يضم العنبر الذهبي والمسك النقي ونجيل الهند الترابي. تعمل هذه
+                            المكونات معًا على تعزيز الإحساس بالفخامة وطول الأمد، لتغلف مرتديها بهالة من الجاذبية الراقية
+                            التي لا تزول. وود هو تجسيد حي لاسم إسينسيا، فهو ليس مجرد عطر، بل هو تعبير عن الهوية، يروي
+                            قصة التميز والجودة العالية في كل مناسبة.</p>
+                    </div>
+                    <div class="col">
+                        <img src="images/products/product1-2.jpg" alt="" class="img-fluid">
+                    </div>
+                </div>
+            </div>
+            <div class="tab-pane fade" id="tab2" role="tabpanel" aria-labelledby="tab2-tab">
+                <div class="row  flex-column flex-md-row justify-content-between">
+                    <div class="col col-md-5 mt-3">
+                        <h3 class="review-title">يسعدنا إبداء رأيكم بالمنتج</h3>
+                        <form action="">
+                            <div class="mb-3">
+                                <label for="" class="form-label"></label>
+                                <input type="text" class="form-control" placeholder="الرجاء إدخال الاسم">
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="" class="form-label"></label>
+                                <input type="email" class="form-control" placeholder="الرجاء إدخال البريد الإلكتروني">
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="" class="form-label"></label>
+                                <textarea name="" id="" class="form-control" rows="5"></textarea>
+                            </div>
+                            <div class="btns filter-button-group f-b-g-modal">
+                                <button class="btn btn-danger">إرسال</button>
+
+                            </div>
+                        </form>
+                    </div>
+                    <div class="col col-md-5 mt-3">
+                        <h3 class="review-title">تقييمات العملاء</h3>
+                        <h3 class="mt-3">4.9</h3>
+                        <div class="rating-stars mt-3">
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                            <i class="fa fa-star checked"></i>
+                        </div>
+                        <p class="mt-3">4500 عميل أبدى رأيه بالمنتج</p>
+                        <div class="mt-3">
+                            <div class="d-flex align-items-center gap-3">
+                                <span>5 <i class="fa fa-star checked"></i>
+                                </span>
+                                <div class="progress mt-3 flex-grow-1" role="progressbar"
+                                    aria-label="Animated striped example" aria-valuenow="75" aria-valuemin="0"
+                                    aria-valuemax="100">
+                                    <div class="progress-bar progress-bar-striped progress-bar-animated"
+                                        style="width: 85%"></div>
+                                </div>
+                            </div>
+                            <div class="d-flex mt-3 align-items-center gap-3">
+                                <span>4 <i class="fa fa-star checked"></i>
+                                </span>
+                                <div class="progress flex-grow-1" role="progressbar"
+                                    aria-label="Animated striped example" aria-valuenow="75" aria-valuemin="0"
+                                    aria-valuemax="100">
+                                    <div class="progress-bar progress-bar-striped progress-bar-animated"
+                                        style="width: 5%"></div>
+                                </div>
+                            </div>
+                            <div class="d-flex mt-3 align-items-center gap-3">
+                                <span>3 <i class="fa fa-star checked"></i>
+                                </span>
+                                <div class="progress flex-grow-1" role="progressbar"
+                                    aria-label="Animated striped example" aria-valuenow="75" aria-valuemin="0"
+                                    aria-valuemax="100">
+                                    <div class="progress-bar progress-bar-striped progress-bar-animated"
+                                        style="width: 6%"></div>
+                                </div>
+                            </div>
+                            <div class="d-flex mt-3 align-items-center gap-3">
+                                <span>2 <i class="fa fa-star checked"></i>
+                                </span>
+                                <div class="progress flex-grow-1" role="progressbar"
+                                    aria-label="Animated striped example" aria-valuenow="75" aria-valuemin="0"
+                                    aria-valuemax="100">
+                                    <div class="progress-bar progress-bar-striped progress-bar-animated"
+                                        style="width: 7%"></div>
+                                </div>
+                            </div>
+                            <div class="d-flex align-items-center gap-3">
+                                <span>1 <i class="fa fa-star checked"></i>
+                                </span>
+                                <div class="progress mt-3 flex-grow-1" role="progressbar"
+                                    aria-label="Animated striped example" aria-valuenow="75" aria-valuemin="0"
+                                    aria-valuemax="100">
+                                    <div class="progress-bar progress-bar-striped progress-bar-animated"
+                                        style="width: 5%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="tab-pane fade" id="tab3" role="tabpanel" aria-labelledby="tab3-tab">
+                <div class="row row-cols-md-2 flex-column flex-md-row">
+                    <div class="col mt-5">
+                        <h3 class="review-title">توصيل يليق بفخامة عطورنا</h3>
+                        <p>نحن نولي تجربتك كامل اهتمامنا، بدءاً من لحظة اختيارك لعطرنا الفاخر وصولاً إلى وصوله بأمان
+                            وأناقة إلى عتبة منزلك. نضمن لك عملية شحن سلسة وموثوقة تعكس جودة منتجاتنا الراقية.</p>
+                        <h3 class="review-title">عملية التغليف والتأمين</h3>
+                        <p>جميع شحناتنا تعامل بعناية قصوى:
+                            التغليف الفاخر: يتم وضع عطورنا في تغليفنا الأنيق والمميز المناسب للهدايا الفاخرة، ثم تُشحن
+                            في صناديق شحن متينة لحمايتها.
+                            تأمين شامل: جميع الشحنات مؤمنة بالكامل ضد الفقد أو التلف. في حال وقوع أي ضرر خارجي واضح عند
+                            الاستلام، يرجى التصوير الفوري والتواصل معنا في غضون 24 ساعة لترتيب عملية
+                            الاستبدال على نفقتنا.</p>
+
+                        <h3 class="review-title">تتبع الشحنة والشفافية</h3>
+                        <p>نؤمن بالشفافية التامة في كل خطوة:
+                            إشعارات فورية: ستتلقى رسالة إلكترونية بمجرد شحن طلبك.
+                            رقم التتبع: ستتضمن الرسالة رقم تتبع ورابطاً مباشراً لشركة الشحن، مما يسمح لك بمتابعة مسار
+                            شحنتك خطوة بخطوة حتى وصولها إليك.</p>
+                    </div>
+                    <div class="col">
+                        <img src="images/20945966.jpg" alt="" class="img-fluid">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bootstrap JS -->
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    </div>
+
+<section class="">
+        <div class="container">
+            <h2 class=" luxury-title mt-5">منتجات مشابهة</h2>
+
+            <div class="swiper luxury-swiper">
+                <div class="swiper-wrapper">
+
+                    <div class="swiper-slide">
+                        <div class="perfume-card">
+                            <div class="perfume-image">
+                                <a href="product.html"><img src="images/lux-perfume/lux-perf1.jpg" alt=" "
+                                        class="img-fluid"></a>
+                            </div>
+                            <div class="perfume-details">
+                                <h4 class="perfume-name">دهن مسك سوفت - 6 مل</h4>
+                                <p class="perfume-desc">نفحات شرقية نبيلة</p>
+                                <div class="perfume-price">$89.99</div>
+                                <button onclick="alert ('تم إضافة العنصر بنجاح')" class="btn-perfume w-100"><i
+                                        class="fa-solid fa-cart-arrow-down"></i> </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="perfume-card">
+                            <div class="perfume-image">
+                                <a href="product.html"><img src="images/lux-perfume/lux-perf2.jpg" alt=" "
+                                        class="img-fluid"></a>
+                            </div>
+                            <div class="perfume-details">
+                                <h4 class="perfume-name">دهن الفخامة - 6 مل</h4>
+                                <p class="perfume-desc">أناقة فرنسية خالدة</p>
+                                <div class="perfume-price">$129.99</div>
+                                <button onclick="alert ('تم إضافة العنصر بنجاح')" class="btn-perfume w-100"><i
+                                        class="fa-solid fa-cart-arrow-down"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="perfume-card">
+                            <div class="perfume-image">
+                                <a href="product.html"><img src="images/lux-perfume/lux-perf3.jpg" alt=" "
+                                        class="img-fluid"></a>
+                            </div>
+                            <div class="perfume-details">
+                                <h4 class="perfume-name">دهن العود - 6 مل</h4>
+                                <p class="perfume-desc">أناقة عربية </p>
+                                <div class="perfume-price">$129.99</div>
+                                <button onclick="alert ('تم إضافة العنصر بنجاح')" class="btn-perfume w-100"><i
+                                        class="fa-solid fa-cart-arrow-down"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="perfume-card">
+                            <div class="perfume-image">
+                                <a href="product.html"><img src="images/lux-perfume/lux-perf4.jpg" alt=" "
+                                        class="img-fluid"></a>
+                            </div>
+                            <div class="perfume-details">
+                                <h4 class="perfume-name">دهن العود رقم 5 - 6 مل </h4>
+                                <p class="perfume-desc">أناقة عربية </p>
+                                <div class="perfume-price">$129.99</div>
+                                <button onclick="alert ('تم إضافة العنصر بنجاح')" class="btn-perfume w-100"><i
+                                        class="fa-solid fa-cart-arrow-down"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="perfume-card">
+                            <div class="perfume-image">
+                                <a href="product.html"><img src="images/lux-perfume/lux-perf5.jpg" alt=" "
+                                        class="img-fluid"></a>
+                            </div>
+                            <div class="perfume-details">
+                                <h4 class="perfume-name">دهن عود الماجد - 3 مل</h4>
+                                <p class="perfume-desc">أناقة عربية من وحي الجمال</p>
+                                <div class="perfume-price">$19.99</div>
+                                <button onclick="alert ('تم إضافة العنصر بنجاح')" class="btn-perfume w-100"><i
+                                        class="fa-solid fa-cart-arrow-down"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="perfume-card">
+                            <div class="perfume-image">
+                                <a href="product.html"><img src="images/lux-perfume/lux-perf6.jpg" alt=" "
+                                        class="img-fluid"></a>
+                            </div>
+                            <div class="perfume-details">
+                                <h4 class="perfume-name">دهن عود الممتاز - 3 مل</h4>
+                                <p class="perfume-desc">أناقة فرنسية خالدة</p>
+                                <div class="perfume-price">$12.99</div>
+                                <button onclick="alert ('تم إضافة العنصر بنجاح')" class="btn-perfume w-100"><i
+                                        class="fa-solid fa-cart-arrow-down"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="perfume-card">
+                            <div class="perfume-image">
+                                <a href="product.html"><img src="images/lux-perfume/lux-perf7.jpg" alt=" "
+                                        class="img-fluid"></a>
+                            </div>
+                            <div class="perfume-details">
+                                <h4 class="perfume-name">دهن عود الماجد الملكي - 3 مل</h4>
+                                <p class="perfume-desc">عود مـلـكـي أسـطوري</p>
+                                <div class="perfume-price">$199.99</div>
+                                <button onclick="alert ('تم إضافة العنصر بنجاح')" class="btn-perfume w-100"><i
+                                        class="fa-solid fa-cart-arrow-down"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="perfume-card">
+                            <div class="perfume-image">
+                                <a href="product.html"><img src="images/lux-perfume/lux-perf8.jpg" alt=" "
+                                        class="img-fluid"></a>
+
+                            </div>
+                            <div class="perfume-details">
+                                <h4 class="perfume-name">دهن مخلط المعمول</h4>
+                                <p class="perfume-desc">غـموض شـرقي أخـاذ</p>
+                                <div class="perfume-price">$159.99</div>
+                                <button onclick="alert ('تم إضافة العنصر بنجاح')" class="btn-perfume w-100"><i
+                                        class="fa-solid fa-cart-arrow-down"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- أزرار التنقل  -->
+                <div class="swiper-button-next luxury-next"></div>
+                <div class="swiper-button-prev luxury-prev"></div>
+
+
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+
+
+
+
+
+
+
+    <div style="background-color: #f5f1e4;">
+        <footer class="mt-5">
+            <div class="container">
+                <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4">
+                    <div class="col first-f mb-3">
+                        <img class="w-50 mb-3" src="images/logo/logo1.jpg" alt="logo">
+                        <p>أفخم متجر عطور في الشرق الاوسط </p>
+                        <ul class="navbar-nav">
+                            <li><i class="fa-solid fa-location-dot"></i>syria-homs</li>
+                            <li><i class="fa-solid fa-phone"></i>0941410355</li>
+                            <li><i class="fa-solid fa-envelope"></i>rabee@gmail.com</li>
+                        </ul>
+                    </div>
+                    <div class="col mb-3">
+                        <h3>أهم الروابط</h3>
+                        <ul class="navbar-nav a-foot">
+                            <li><a href="">الرئيسية</a></li>
+                            <li><a href="">العطور الفاخرة</a></li>
+                            <li><a href="">عطور للرجال</a></li>
+                            <li><a href="">عطور للنساء</a></li>
+                        </ul>
+                    </div>
+                    <div class="col mb-3">
+                        <h3>تصفح موقعنا </h3>
+                        <ul class="navbar-nav a-foot">
+                            <li><a href="">أحدث العطور</a></li>
+                            <li><a href="">الأكثر مبيعا</a></li>
+                            <li><a href="">الباقات والعروض</a></li>
+                            <li><a href="">زبوت عطرية</a></li>
+                        </ul>
+                    </div>
+                    <div class="col">
+                        <h3>أهم الملاحظات</h3>
+                        <form action="">
+                            <input type="text" placeholder="الرجاء كتابة الملاحظات" class="form-control w-75">
+                            <button class="btn btn-foot w-75 "> إرسال</button>
+
+                        </form>
+                    </div>
+                </div>
+                <div class="row row-cols-1 row-cols-md-2 mt-3 ">
+                    <div class="col">
+                        <img src="images/payments.png" alt="">
+                    </div>
+                    <div class="col d-flex justify-content-end">
+                        <p class="text-white text-center mt-3">جميع الحقوق محفوظة &copy; لمتجر إيسينسيا للعطور 2025</p>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+
+
+
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"
+        integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script src="https://unpkg.com/isotope-layout@3/dist/isotope.pkgd.min.js"></script>
+    <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+    <script src="js/bootstraps.js"></script>
+    <script src="js/script.js"></script>
+    <script>
+        var luxurySwiper = new Swiper('.luxury-swiper', {
+            slidesPerView: 1,
+            spaceBetween: 20,
+            loop: true,
+            autoplay: {
+                delay: 4000,
+                disableOnInteraction: false,
+            },
+            pagination: {
+                el: '.luxury-pagination',
+                clickable: true,
+            },
+            navigation: {
+                nextEl: '.luxury-next',
+                prevEl: '.luxury-prev',
+            },
+            breakpoints: {
+                640: {
+                    slidesPerView: 2,
+                    spaceBetween: 20,
+                },
+                768: {
+                    slidesPerView: 3,
+                    spaceBetween: 25,
+                },
+                1024: {
+                    slidesPerView: 4,
+                    spaceBetween: 30,
+                },
+            }
+        });
+    </script>
+
+</body>
+
+</html>

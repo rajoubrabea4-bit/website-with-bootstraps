@@ -1,0 +1,730 @@
+@import url('https://fonts.googleapis.com/css2?family=Almarai:wght@300;400;700;800&family=Cairo:wght@200..1000&display=swap');
+
+:root {
+    --mainColor: #f5f1e4;
+    /* ex bgc */
+    --secondaryColor: #2a2a2a;
+    /* links*/
+    --thirdColor: #9e6345;
+    /*hover*/
+
+}
+
+
+
+body {
+    font-family: cairo !important;
+
+}
+
+/* start header */
+.top-header {
+    background-color: var(--mainColor);
+
+
+}
+
+.buttom-header {
+    background-color: var(--mainColor);
+}
+
+a {
+    text-decoration: none;
+    color: var(--secondaryColor) !important;
+}
+
+.left-header a {
+    margin-left: 20px;
+    border-left: 1px solid var(--secondaryColor);
+    padding-left: 15px;
+    transition: all 0.3s;
+}
+
+.left-header a:hover {
+    color: var(--thirdColor) !important;
+}
+
+.menu-icon {
+    border-radius: 3px !important;
+    box-shadow: none !important;
+}
+
+.nav-link {
+    font-weight: 700 !important;
+}
+
+/* end header */
+
+/* start categories */
+.slider {
+
+    height: 500px;
+}
+
+@media (max-width: 575.98px) {
+    .slider {
+
+        height: 150px;
+    }
+}
+
+
+.categories {
+    margin-top: 60px !important;
+
+}
+
+.card {
+    border: none;
+}
+
+.cate {
+    overflow: hidden;
+}
+
+.cate img {
+    transition: all 0.3s;
+
+}
+
+.cate:hover img {
+    transform: scale(1.07);
+}
+
+.section-title {
+    margin-bottom: 30px;
+    font-family: almarai;
+    font-weight: bold;
+    font-size: 800;
+    color: var(--thirdColor);
+}
+
+.name-perfume {
+    color: var(--secondaryColor);
+    margin-top: 2px;
+    text-align: center;
+}
+
+/* end categories */
+
+/* start products */
+.products {
+    margin-top: 60px;
+}
+
+.filter-button-group .btn {
+    background-color: white !important;
+    border: 2px solid #9e6345 !important;
+    color: #9e6345 !important;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    margin: 0 5px;
+}
+
+.filter-button-group .btn:hover,
+.filter-button-group .btn:focus,
+.filter-button-group .btn:active {
+    background-color: #9e6345 !important;
+    color: white !important;
+    border-color: #9e6345 !important;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(158, 99, 69, 0.3);
+}
+
+.filter-button-group .btn.active {
+    background-color: #9e6345 !important;
+    color: white !important;
+    border-color: #9e6345 !important;
+}
+
+.product .card {
+    position: relative;
+}
+
+.product .card img {
+    transition: all 0.3s;
+
+}
+
+.product .card img:hover {
+    cursor: pointer;
+    transform: scale(1.05);
+
+}
+
+.product-info {
+    padding: 10px;
+    font-weight: bold;
+    font-size: 20px;
+    text-align: center;
+}
+
+.btn-perfume {
+    border: 1px solid #ccc;
+    background-color: white;
+
+    height: 30px;
+    transition: all 0.3s;
+    border-radius: 15px;
+    margin-top: 10px;
+}
+
+.btn-perfume:hover {
+    background-color: #e2ac8c;
+
+}
+
+.quick-icons {
+    position: relative;
+    top: 110px;
+    right: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    z-index: 1000;
+
+
+}
+
+.perfume-card:hover .quick-icons {
+    opacity: 1;
+}
+
+@media (max-width: 576px) {
+    .quick-icons {
+        position: relative;
+        top: 110px;
+        right: 0px;
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        z-index: 1000;
+
+
+    }
+
+    
+}
+
+.quick-icons i {
+    position: relative;
+    font-size: 18px;
+    z-index: 1000;
+    transition: all 0.3s;
+}
+
+.quick-icons i:hover {
+    transform: scale(1.2);
+}
+
+.section-modal-title {
+    font-family: almarai;
+    font-weight: bold;
+    font-size: x-large;
+    color: var(--thirdColor);
+}
+
+.price-modal {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.btns-qualtity button {
+    border: 1px solid #eee;
+}
+
+.btns-qualtity button:hover {
+    border: 1px solid var(--thirdColor);
+}
+
+.btns-qualtity button:active {
+    border: 1px solid var(--thirdColor) !important;
+}
+
+.f-b-g-modal .btn {
+    font-weight: 400 !important;
+    font-size: 18px !important;
+    border: 1px solid #e2ac8c !important;
+}
+
+.f-b-g-modal .btn:hover {
+    background-color: #9e6345 !important;
+}
+
+/* end products */
+
+/* essenc section start*/
+.essenc-vid {
+    margin-top: 90px;
+}
+
+.container-fluid {
+    position: relative;
+    overflow: hidden;
+    height: 100vh;
+    padding: 0 !important;
+    margin: 0 !important;
+}
+
+.background-video {
+    min-width: 100%;
+    min-height: 100%;
+    width: auto;
+    height: auto;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 1;
+}
+
+
+/* essenc section end*/
+
+/* lux-perf start */
+/* قسم العطور الفاخرة */
+.luxury-perfumes {
+    padding-top: 70px;
+    background-color: var(--mainColor);
+    height: 650px;
+}
+
+.luxury-title {
+    margin-bottom: 50px;
+    font-family: almarai;
+    font-weight: bold;
+    font-size: 800;
+    color: var(--thirdColor);
+}
+
+
+
+/* كارد العطر */
+.perfume-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+    border: 1px solid #f0f0f0;
+
+}
+
+.perfume-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(158, 99, 69, 0.15);
+
+}
+
+/* صورة العطر */
+.perfume-image {
+    position: relative;
+    overflow: hidden;
+    background: #f8f9fa;
+}
+
+.perfume-image img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    transition: all 0.4s ease;
+
+}
+
+.perfume-card:hover .perfume-image img {
+    transform: scale(1.05);
+}
+
+
+/* تفاصيل العطر */
+.perfume-details {
+    padding: 20px;
+    text-align: center;
+}
+
+.perfume-name {
+    font-family: 'Almarai', sans-serif;
+    font-weight: 700;
+    color: #2c1810;
+    margin-bottom: 8px;
+    font-size: 1.2rem;
+}
+
+.perfume-desc {
+    color: #6c757d;
+    font-size: 0.9rem;
+    margin-bottom: 15px;
+    line-height: 1.4;
+}
+
+.perfume-price {
+    font-family: 'Almarai', sans-serif;
+    font-weight: 700;
+    color: #9e6345;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+
+
+/* تخصيص سلايدر العطور الفاخرة */
+.luxury-swiper {
+    padding: 20px 40px;
+    position: relative;
+}
+
+.luxury-next,
+.luxury-prev {
+    color: #9e6345;
+    background: white;
+    width: 40px;
+    height: 50px;
+    border-radius: 50%;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+}
+
+/* .luxury-next::after,
+.luxury-prev::after {
+    font-size: 14px;
+    font-weight: bold;
+} */
+
+.luxury-next:hover,
+.luxury-prev:hover {
+    background: #9e6345;
+    color: white;
+    transform: scale(1.1);
+}
+
+.luxury-pagination {
+    position: relative;
+    margin-top: 30px;
+}
+
+
+/* تحسين الكروت داخل السلايدر */
+.luxury-swiper .swiper-slide {
+    height: auto;
+    display: flex;
+    justify-content: center;
+}
+
+.luxury-swiper .perfume-card {
+    margin: 0 10px;
+}
+
+/* lux-perf end */
+.mini-card {
+    background-color: var(--mainColor);
+    margin: 10px;
+    padding: 5px;
+    border-radius: 5px;
+}
+
+.mini-card img {
+    border-radius: 10px;
+}
+
+.btns-mini {
+    background-color: white !important;
+
+}
+
+.row-mini-card {
+    padding-bottom: 20px;
+    border-bottom: 2px dashed red;
+}
+
+.week-products {
+    padding-top: 50px;
+
+}
+
+.product-sm {
+    background-color: whitesmoke;
+    padding: 5px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.product-sm:hover img {
+    transform: scale(1.05);
+}
+
+.product-sm img {
+    border-radius: 10px;
+    transition: all 0.3s;
+}
+
+.product-sm .week-info :first-child {
+    font-weight: bold;
+}
+
+.product-sm .week-info :last-child {
+    font-weight: bold;
+    color: var(--thirdColor);
+}
+
+.mini-title {
+    font-weight: bold;
+    margin-bottom: 25px;
+    font-size: 20px;
+}
+
+.week-card {
+    transition: all 0.3s;
+    border: 1px solid var(--mainColor);
+    border-radius: 10px;
+    box-shadow: 0px 3px 3px #e2ab8cc3;
+}
+
+.week-card:hover {
+    transform: scale(1.01);
+    box-shadow: 0px 10px 10px #e2ab8cc3;
+}
+
+.ads {
+    padding-top: 70px;
+    background-color: var(--mainColor);
+
+    padding-bottom: 100px !important;
+}
+
+.ad-card {
+    border-radius: 10px !important;
+    cursor: pointer;
+}
+
+.ad-card img {
+    transition: all 0.3s;
+}
+
+.ad-card:hover img {
+    transform: scale(1.1);
+}
+
+.ad-card .overlay {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: #5c523369;
+    z-index: 100 !important;
+}
+
+.ad-card .ad-info {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    text-align: center;
+    z-index: 101 !important;
+}
+
+.ad-card .ad-info h3 {
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+    font-family: almarai;
+
+}
+
+.ad-card .ad-info p {
+    color: white;
+}
+
+.btn-ads {
+    background-color: var(--thirdColor) !important;
+    color: white;
+    transition: all 0.3s;
+
+}
+
+.btn-ads:hover {
+    color: white;
+    background-color: #2d4e87;
+    transform: scale(1.03);
+}
+
+footer {
+    background-color: #9e6345;
+    padding-top: 60px;
+    border-top-right-radius: 50px;
+    border-top-left-radius: 50px;
+    position: relative;
+}
+
+.first-f {
+    color: white;
+}
+
+.btn-foot {
+    background-color: white;
+    transition: all 0.3s;
+    margin-top: 10px !important;
+}
+
+.btn-foot:hover {
+    background-color: #f5f1e4 !important;
+
+}
+
+footer h3 {
+    font-family: almarai;
+    font-weight: bold;
+    color: white;
+}
+
+.a-foot a {
+    color: rgb(196, 194, 194) !important;
+}
+
+footer .row:first-child {
+    border-bottom: 1px solid var(--mainColor);
+    padding-bottom: 30px;
+}
+
+footer li {
+    margin-bottom: 10px;
+}
+
+.carousel-img-slider-product {
+    position: absolute !important;
+    bottom: 70px !important;
+    right: -150px !important;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+}
+
+.img-slider-product {
+    width: 80px !important;
+    height: 80px !important;
+    border-radius: 20px;
+    border: 1px solid #ccc !important;
+}
+
+.nav-tabs .nav-link {
+    background-color: transparent;
+    color: inherit !important;
+}
+
+.rating-stars {
+    font-size: 1.2rem;
+    /* للتحكم في حجم النجوم */
+    color: #ccc;
+    /* لون النجوم الفارغة (رمادي خفيف - يُطبق على النصف النجمة في بعض الإصدارات) */
+}
+
+.rating-stars .checked {
+    color: #FFC107;
+    /* لون ذهبي/أصفر للنجوم الممتلئة والنصف ممتلئة */
+}
+
+.review-title {
+    font-family: almarai;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.bunner {
+    padding-top: 50px;
+    padding-bottom: 50px;
+    background-color: var(--thirdColor);
+
+}
+
+.bunner .section-title {
+    color: white;
+    font-weight: bold;
+    font-size: 35px;
+    font-family: almarai;
+    text-align: center;
+}
+
+.flteer {
+    background-color: var(--mainColor);
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 15px;
+}
+
+.title-filteer {
+    font-weight: bold;
+    font-size: 22px;
+    font-family: almarai;
+}
+
+.filter-button-for-mob {
+    background-color: #9e6345 !important;
+}
+
+.card-product-title {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.summary {
+    background-color: #f5f1e4;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.cart-item {
+    border-bottom: 1px dashed #ccc;
+    margin-bottom: 15px;
+}
+
+.user-info {
+    background-color: #f5f1e4;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.pay-sect {
+    margin-bottom: 70px;
+}
+
+.total-price {
+    font-size: 18px;
+    font-weight: bold;
+    color: #9e6345;
+}
+
+.master-card {
+    background-color: #f5f1e4;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.master-card img {
+    top: 50%;
+    left: 5px;
+}
+
+.iti {
+    width: 100%;
+}
+
+.iti__country-list {
+    position: absolute !important;
+    left: 0;
+}
+
+.nav-word a {
+    transition: 0.3s;
+}
+
+.nav-word a:hover {
+    color: #9e6345 !important;
+}
+
+.swip-lux-blue {
+    width: 30px !important;
+    height: 30px !important;
+    color: var(--thirdColor) !important;
+}
+
+.swip-lux-blue:hover {
+    color: white !important;
+}
